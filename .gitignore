@@ -9,3 +9,6 @@ __pycache__/
 keystore/
 *.db
 config.yaml
+*.egg-info/
+dist/
+build/
