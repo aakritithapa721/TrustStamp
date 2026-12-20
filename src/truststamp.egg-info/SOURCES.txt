@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+src/truststamp/__init__.py
+src/truststamp.egg-info/PKG-INFO
+src/truststamp.egg-info/SOURCES.txt
+src/truststamp.egg-info/dependency_links.txt
+src/truststamp.egg-info/requires.txt
+src/truststamp.egg-info/top_level.txt
